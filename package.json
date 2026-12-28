@@ -1,0 +1,19 @@
+{
+  "name": "project-apex-road-racing",
+  "version": "1.0.0",
+  "description": "PROJECT APEX: ROAD RACING — Realistic 3D Production-Car Browser Racing Simulator",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "npx tsx tests/verify_simulation.ts"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.35.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
